@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+qdrant-client
+sentence-transformers
+pypdf
+requests
+python-multipart
