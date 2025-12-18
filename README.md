@@ -1,1 +1,1 @@
-Developed by flewops.com
+Developed by https://flewops.com/
